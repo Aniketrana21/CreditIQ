@@ -1,0 +1,37 @@
+[
+  {
+    "Model":"KNN",
+    "Best Params":{
+      "n_neighbors":7,
+      "weights":"uniform"
+    },
+    "Best CV F1":0.5744211908
+  },
+  {
+    "Model":"SVC",
+    "Best Params":{
+      "C":1,
+      "gamma":"scale",
+      "kernel":"linear"
+    },
+    "Best CV F1":0.7779464067
+  },
+  {
+    "Model":"Random Forest",
+    "Best Params":{
+      "max_depth":null,
+      "min_samples_leaf":3,
+      "n_estimators":100
+    },
+    "Best CV F1":0.9074572925
+  },
+  {
+    "Model":"Gradient Boosting",
+    "Best Params":{
+      "learning_rate":0.05,
+      "max_depth":2,
+      "n_estimators":100
+    },
+    "Best CV F1":0.9513815683
+  }
+]

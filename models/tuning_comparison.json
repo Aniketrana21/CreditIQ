@@ -1,0 +1,22 @@
+[
+  {
+    "Model":"KNN",
+    "Tuned F1":0.5576923077,
+    "Tuned Accuracy":0.7578947368
+  },
+  {
+    "Model":"SVC",
+    "Tuned F1":0.7931034483,
+    "Tuned Accuracy":0.8736842105
+  },
+  {
+    "Model":"Random Forest",
+    "Tuned F1":0.8833333333,
+    "Tuned Accuracy":0.9263157895
+  },
+  {
+    "Model":"Gradient Boosting",
+    "Tuned F1":0.944,
+    "Tuned Accuracy":0.9631578947
+  }
+]
