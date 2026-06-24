@@ -34,7 +34,7 @@ CUSTOM_CSS = f"""
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600&display=swap');
 
 html, body, [class*="css"] {{
-    font-family: 'Source Sans 3', sans-serif;
+    font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
 }}
 
 .stApp {{
@@ -54,7 +54,7 @@ h1, h2, h3 {{
 }}
 
 .cw-eyebrow {{
-    font-family: 'IBM Plex Mono', monospace;
+   font-family: "IBM Plex Mono", Consolas, monospace;
     font-size: 0.72rem;
     letter-spacing: 0.18em;
     text-transform: uppercase;
@@ -63,7 +63,7 @@ h1, h2, h3 {{
 }}
 
 .cw-hero-title {{
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: "Space Grotesk", "Segoe UI", Arial, sans-serif;
     font-size: 2.6rem;
     font-weight: 700;
     color: {PAPER};
@@ -86,7 +86,7 @@ h1, h2, h3 {{
 }}
 
 .cw-metric-label {{
-    font-family: 'IBM Plex Mono', monospace;
+    font-family: "IBM Plex Mono", Consolas, monospace;
     font-size: 0.68rem;
     letter-spacing: 0.12em;
     text-transform: uppercase;
@@ -94,7 +94,7 @@ h1, h2, h3 {{
 }}
 
 .cw-metric-value {{
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: "Space Grotesk", "Segoe UI", Arial, sans-serif;
     font-size: 2.1rem;
     font-weight: 600;
     color: {PAPER};
@@ -122,17 +122,17 @@ h1, h2, h3 {{
 }}
 
 .cw-verdict-title {{
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: "Space Grotesk", "Segoe UI", Arial, sans-serif;
     font-size: 1.4rem;
     font-weight: 700;
 }}
 
 .cw-mono {{
-    font-family: 'IBM Plex Mono', monospace;
+    font-family: "IBM Plex Mono", Consolas, monospace;
 }}
 
 div[data-testid="stMetricValue"] {{
-    font-family: 'Space Grotesk', sans-serif;
+    font-family: "Space Grotesk", "Segoe UI", Arial, sans-serif;
 }}
 
 button[kind="primary"] {{
@@ -151,7 +151,7 @@ button[kind="primary"]:hover {{
 }}
 
 .stTabs [data-baseweb="tab"] {{
-    font-family: 'IBM Plex Mono', monospace;
+    font-family: "IBM Plex Mono", Consolas, monospace;
     font-size: 0.85rem;
     letter-spacing: 0.04em;
 }}
