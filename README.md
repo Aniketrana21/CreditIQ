@@ -1,4 +1,4 @@
-# CreditWise — Loan Approval Intelligence
+# CreditIQ — Loan Approval Intelligence
 
 An ML-powered loan approval system built for **SecureTrust Bank's** internal underwriting workflow. CreditWise predicts whether a loan application should be approved, and benchmarks eleven classification models against each other so the decision behind every prediction is transparent rather than a black box.
 
