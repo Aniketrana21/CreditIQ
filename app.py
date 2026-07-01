@@ -282,18 +282,18 @@ with tab_predict:
         with st.form("predict_form"):
             c1, c2 = st.columns(2)
             with c1:
-                applicant_income = st.number_input("Applicant monthly income (₹)", 2000, 25000, 10000, step=500)
-                coapplicant_income = st.number_input("Co-applicant monthly income (₹)", 0, 12000, 5000, step=500)
+                applicant_income = st.number_input("Applicant monthly income (₹)", 2000, 10000000, 10000, step=500)
+                coapplicant_income = st.number_input("Co-applicant monthly income (₹)", 0, 10000000, 5000, step=500)
                 age = st.slider("Age", 21, 65, 35)
                 dependents = st.selectbox("Dependents", [0, 1, 2, 3], index=1)
                 credit_score = st.slider("Credit score", 300, 850, 680)
                 existing_loans = st.selectbox("Existing loans", [0, 1, 2, 3, 4], index=1)
             with c2:
                 dti_ratio = st.slider("Debt-to-income ratio", 0.0, 1.0, 0.35, step=0.01)
-                savings = st.number_input("Savings balance (₹)", 0, 25000, 10000, step=500)
-                collateral_value = st.number_input("Collateral value (₹)", 0, 55000, 25000, step=500)
-                loan_amount = st.number_input("Loan amount requested (₹)", 1000, 45000, 20000, step=500)
-                loan_term = st.selectbox("Loan term (months)", [12, 24, 36, 48, 60, 72, 84], index=4)
+                savings = st.number_input("Savings balance (₹)", 0, 1500000, 10000, step=500)
+                collateral_value = st.number_input("Collateral value (₹)", 0, 5500000, 25000, step=500)
+                loan_amount = st.number_input("Loan amount requested (₹)", 1000, 100000000, 20000, step=500)
+                loan_term = st.selectbox("Loan term (months)", [12, 24, 36, 48, 60, 72, 84, 96 , 108 , 120], index=4)
                 education = st.selectbox("Education level", ["Graduate", "Not Graduate"])
 
             st.markdown("---")
