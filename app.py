@@ -260,7 +260,7 @@ with st.sidebar:
 # Hero
 # ---------------------------------------------------------------------------
 st.markdown('<div class="cw-eyebrow">MACHINE LEARNING · LOAN UNDERWRITING</div>', unsafe_allow_html=True)
-st.markdown('<p class="cw-hero-title">CreditWise</p>', unsafe_allow_html=True)
+st.markdown('<p class="cw-hero-title">CreditIQ</p>', unsafe_allow_html=True)
 st.markdown(
     '<p class="cw-hero-sub">An intelligent loan approval system trained on historical applicant data — '
     'predicting approval likelihood in real time and benchmarking eleven classifiers '
