@@ -12,7 +12,7 @@ import streamlit as st
 # Page config + theme
 # ---------------------------------------------------------------------------
 st.set_page_config(
-    page_title="CreditWise · Loan Approval Intelligence",
+    page_title="CreditIQ · Loan Approval Intelligence",
     page_icon="🏦",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -247,7 +247,7 @@ def build_feature_row(form_values: dict) -> pd.DataFrame:
 # ---------------------------------------------------------------------------
 with st.sidebar:
     st.markdown('<div class="cw-eyebrow">SecureTrust Bank · Internal Tool</div>', unsafe_allow_html=True)
-    st.markdown("### CreditWise")
+    st.markdown("### CreditIQ")
     st.caption("Loan approval intelligence, built on 11 trained models with cross-validated benchmarking.")
     st.markdown("---")
     st.markdown(f"**Best model (by F1):** {BEST_MODEL_NAME}")
