@@ -2,7 +2,7 @@
 
 An ML-powered loan approval system built for **SecureTrust Bank's** internal underwriting workflow. CreditWise predicts whether a loan application should be approved, and benchmarks eleven classification models against each other so the decision behind every prediction is transparent rather than a black box.
 
-**[🔗 Live demo](#)** · **[📓 Original analysis notebook](notebook/credit_wise_final.ipynb)**
+**[🔗 Live demo](https://creditiq-2026-latest.streamlit.app/)** · **[📓 Original analysis notebook](notebook/credit_wise_final.ipynb)**
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.8-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-1.58-FF4B4B)
 
